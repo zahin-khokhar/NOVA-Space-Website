@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+        .background-video{
+            height: 100%;
+            width: 100%;
+            position: fixed;
+            top: 0%;
+            left: 0%;
+            object-fit: cover;
+            z-index: -1;
+        }
+        .navbar{
+            background-color: black;
+            border: 1px solid black;
+            display: flex;
+            justify-content: space-between;
+            padding-top: 20px;
+        }
+        nav a{
+            text-decoration: none;
+            color: red;
+            padding: 20px;
+        }
+        #box{
+            
+            margin: auto;
+            margin-top: 30px;
+            border: 3px solid red;
+            width: 40%;
+            height: 550px;
+            background-color: black;
+            color: white;
+            border-radius: 20px 20px 20px 20px;
+            font-family: sans-serif;
+        }
+        div input{
+            margin-left: 35px;
+            width: 80%;
+            border-radius: 5px;
+            height: 40px;
+            margin-bottom: 15px;
+        }
+        #head{
+            margin-top: 20px;
+            text-align: center;
+        }
+        #main{
+            margin-left: 25px;
+        }
+        button{
+            border: none;
+            text-align: center;
+            width: 90%;
+            height: 40px;
+            margin: auto;
+            background-color: red;
+            color: white;
+            margin-top: 10px;
+            margin-left: 10px;
+            font-size: 20px;
+        }
+        label{
+            display: block;
+            padding-left: 40px;
+        }
+    </style>
+</head>
+<body>
+    <video autoplay loop muted class="background-video">
+            <source src="C:\Users\ADMIN\Desktop\zahin12-55\3-135655112_medium.mp4" type="video/mp4">
+        </video>
+    <div class="navbar">
+            <nav>
+                <a href="udp.html">Home</a>
+                <a href="mission.html">Missions</a>
+            </nav>
+            <h1 style="color: white;">NOVA</h1>
+            <nav>
+                <a href="vehicles.html">Vehicles</a>
+                <a href="contact2.html">Contact Us</a>
+            </nav>
+        </div>
+        
+    <div id="box">
+        <div id="head">
+            <h1>CONTACT NOVA</h1>
+            <h3>Have a question? Contact us?</h3>
+        </div><hr>
+        <div id="main">
+            <label>Name</label><br><input type="text" placeholder="Enter your name" required><br>
+            <label>Email</label><br><input type="email" placeholder="Enter your email" required><br>
+            <label>Message</label><br><input style="height: 90px;" type="text" placeholder="Enter your message"><br>
+            <button>SEND MESSAGE</button>
+        </div>
+    </div>
+</body>
+</html>
